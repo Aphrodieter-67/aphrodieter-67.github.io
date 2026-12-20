@@ -1,7 +1,7 @@
 {
-  "name": "Wer ist der gemeine Stinkekäsewerfer?",
-  "short_name": "Stinkekäse",
-  "description": "Finde den Stinkekäsewerfer – mit Aufgaben aus Mathe und Deutsch",
+  "name": "Spritzhausen",
+  "short_name": "Spritzhausen",
+  "description": "Fahr mit dem Cabrio durch Spritzhausen, erledige Aufträge mit der Wasserpistole und löse Aufgaben aus Mathe und Deutsch",
   "lang": "de",
   "start_url": "./",
   "scope": "./",
